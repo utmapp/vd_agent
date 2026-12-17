@@ -267,6 +267,7 @@ static void daemon_error_cb(VDAgentConnection *conn, GError *err)
         syslog(LOG_ERR, "%s", err->message);
         g_error_free(err);
     }
+    agent->conn = NULL;
     g_clear_pointer(&conn, vdagent_connection_destroy);
     vdagent_quit_loop(agent);
 }
