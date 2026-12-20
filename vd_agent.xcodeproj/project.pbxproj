@@ -44,7 +44,7 @@
 		CE03A1192CEA83C6006884EE /* com.redhat.spice.vdagent.plist in CopyFiles */ = {isa = PBXBuildFile; fileRef = CE03A10C2CEA838C006884EE /* com.redhat.spice.vdagent.plist */; };
 		CE03A1262CEA8EF1006884EE /* libiconv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A1232CEA8EF1006884EE /* libiconv.tbd */; };
 		CE03A1272CEA8EF1006884EE /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A1242CEA8EF1006884EE /* libz.tbd */; };
-		CE03A1282CEA8EF1006884EE /* libpcre2-8.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A1252CEA8EF1006884EE /* libpcre2-8.tbd */; };
+		CE03A1282CEA8EF1006884EE /* libpcre2-8.a in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A1252CEA8EF1006884EE /* libpcre2-8.a */; };
 		CE03A12A2CEA8F18006884EE /* libffi.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A1292CEA8F18006884EE /* libffi.tbd */; };
 		CE03A12C2CEA8F6A006884EE /* libgmodule-2.0.a in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A12B2CEA8F60006884EE /* libgmodule-2.0.a */; };
 		CE03A12E2CEA8F75006884EE /* libintl.a in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A12D2CEA8F75006884EE /* libintl.a */; };
@@ -59,7 +59,7 @@
 		CE54BD922CEA910000FE3930 /* libresolv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A12F2CEA8FBA006884EE /* libresolv.tbd */; };
 		CE54BD932CEA910200FE3930 /* libffi.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A1292CEA8F18006884EE /* libffi.tbd */; };
 		CE54BD942CEA910600FE3930 /* libiconv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A1232CEA8EF1006884EE /* libiconv.tbd */; };
-		CE54BD952CEA910700FE3930 /* libpcre2-8.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A1252CEA8EF1006884EE /* libpcre2-8.tbd */; };
+		CE54BD952CEA910700FE3930 /* libpcre2-8.a in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A1252CEA8EF1006884EE /* libpcre2-8.a */; };
 		CE54BD962CEA910E00FE3930 /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = CE03A1242CEA8EF1006884EE /* libz.tbd */; };
 /* End PBXBuildFile section */
 
@@ -136,7 +136,7 @@
 		CE03A10D2CEA838C006884EE /* com.redhat.spice.vdagentd.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = com.redhat.spice.vdagentd.plist; sourceTree = "<group>"; };
 		CE03A1232CEA8EF1006884EE /* libiconv.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libiconv.tbd; path = usr/lib/libiconv.tbd; sourceTree = SDKROOT; };
 		CE03A1242CEA8EF1006884EE /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
-		CE03A1252CEA8EF1006884EE /* libpcre2-8.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libpcre2-8.tbd"; path = "usr/lib/libpcre2-8.tbd"; sourceTree = SDKROOT; };
+		CE03A1252CEA8EF1006884EE /* libpcre2-8.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = "libpcre2-8.a"; path = "$(DERIVED_FILE_DIR)/lib/libpcre2-8.a"; sourceTree = "<absolute>"; };
 		CE03A1292CEA8F18006884EE /* libffi.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libffi.tbd; path = usr/lib/libffi.tbd; sourceTree = SDKROOT; };
 		CE03A12B2CEA8F60006884EE /* libgmodule-2.0.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = "libgmodule-2.0.a"; path = "$(DERIVED_FILE_DIR)/lib/libgmodule-2.0.a"; sourceTree = "<group>"; };
 		CE03A12D2CEA8F75006884EE /* libintl.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libintl.a; path = "$(DERIVED_FILE_DIR)/lib/libintl.a"; sourceTree = "<group>"; };
@@ -159,7 +159,7 @@
 				CE03A12A2CEA8F18006884EE /* libffi.tbd in Frameworks */,
 				CE03A1262CEA8EF1006884EE /* libiconv.tbd in Frameworks */,
 				CE03A1272CEA8EF1006884EE /* libz.tbd in Frameworks */,
-				CE03A1282CEA8EF1006884EE /* libpcre2-8.tbd in Frameworks */,
+				CE03A1282CEA8EF1006884EE /* libpcre2-8.a in Frameworks */,
 				CE03A0C82CE904D3006884EE /* libgio-2.0.a in Frameworks */,
 				CE03A0C92CE904D4006884EE /* libglib-2.0.a in Frameworks */,
 				CE03A0CC2CE90506006884EE /* libgobject-2.0.a in Frameworks */,
@@ -178,7 +178,7 @@
 				CE54BD922CEA910000FE3930 /* libresolv.tbd in Frameworks */,
 				CE54BD932CEA910200FE3930 /* libffi.tbd in Frameworks */,
 				CE54BD942CEA910600FE3930 /* libiconv.tbd in Frameworks */,
-				CE54BD952CEA910700FE3930 /* libpcre2-8.tbd in Frameworks */,
+				CE54BD952CEA910700FE3930 /* libpcre2-8.a in Frameworks */,
 				CE54BD962CEA910E00FE3930 /* libz.tbd in Frameworks */,
 				CE03A0EF2CE97931006884EE /* libgio-2.0.a in Frameworks */,
 				CE03A0F02CE97933006884EE /* libglib-2.0.a in Frameworks */,
@@ -267,7 +267,7 @@
 				CE03A12F2CEA8FBA006884EE /* libresolv.tbd */,
 				CE03A1292CEA8F18006884EE /* libffi.tbd */,
 				CE03A1232CEA8EF1006884EE /* libiconv.tbd */,
-				CE03A1252CEA8EF1006884EE /* libpcre2-8.tbd */,
+				CE03A1252CEA8EF1006884EE /* libpcre2-8.a */,
 				CE03A1242CEA8EF1006884EE /* libz.tbd */,
 				CE03A0C52CE904C4006884EE /* libgio-2.0.a */,
 				CE03A0C62CE904C4006884EE /* libglib-2.0.a */,
@@ -411,11 +411,13 @@
 				"$(GLIB_X86_64_PREFIX)/lib/libgobject-2.0.a",
 				"$(GLIB_X86_64_PREFIX)/lib/libgmodule-2.0.a",
 				"$(GLIB_X86_64_PREFIX)/lib/libintl.a",
+				"$(GLIB_X86_64_PREFIX)/lib/libpcre2-8.a",
 				"$(GLIB_ARM64_PREFIX)/lib/libgio-2.0.a",
 				"$(GLIB_ARM64_PREFIX)/lib/libglib-2.0.a",
 				"$(GLIB_ARM64_PREFIX)/lib/libgobject-2.0.a",
 				"$(GLIB_ARM64_PREFIX)/lib/libgmodule-2.0.a",
 				"$(GLIB_ARM64_PREFIX)/lib/libintl.a",
+				"$(GLIB_ARM64_PREFIX)/lib/libpcre2-8.a",
 			);
 			name = "Build universal GLib";
 			outputFileListPaths = (
@@ -426,6 +428,7 @@
 				"$(DERIVED_FILE_DIR)/lib/libgobject-2.0.a",
 				"$(DERIVED_FILE_DIR)/lib/libgmodule-2.0.a",
 				"$(DERIVED_FILE_DIR)/lib/libintl.a",
+				"$(DERIVED_FILE_DIR)/lib/libpcre2-8.a",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -445,11 +448,13 @@
 				"$(GLIB_X86_64_PREFIX)/lib/libgobject-2.0.a",
 				"$(GLIB_X86_64_PREFIX)/lib/libgmodule-2.0.a",
 				"$(GLIB_X86_64_PREFIX)/lib/libintl.a",
+				"$(GLIB_X86_64_PREFIX)/lib/libpcre2-8.a",
 				"$(GLIB_ARM64_PREFIX)/lib/libgio-2.0.a",
 				"$(GLIB_ARM64_PREFIX)/lib/libglib-2.0.a",
 				"$(GLIB_ARM64_PREFIX)/lib/libgobject-2.0.a",
 				"$(GLIB_ARM64_PREFIX)/lib/libgmodule-2.0.a",
 				"$(GLIB_ARM64_PREFIX)/lib/libintl.a",
+				"$(GLIB_ARM64_PREFIX)/lib/libpcre2-8.a",
 			);
 			name = "Build universal GLib";
 			outputFileListPaths = (
@@ -460,6 +465,7 @@
 				"$(DERIVED_FILE_DIR)/lib/libgobject-2.0.a",
 				"$(DERIVED_FILE_DIR)/lib/libgmodule-2.0.a",
 				"$(DERIVED_FILE_DIR)/lib/libintl.a",
+				"$(DERIVED_FILE_DIR)/lib/libpcre2-8.a",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
